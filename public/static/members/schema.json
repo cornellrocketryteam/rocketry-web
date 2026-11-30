@@ -24,23 +24,37 @@
               "subteam": {
                 "type": "string",
                 "enum": [
-                  "business",
-                  "electrical",
-                  "propulsion",
-                  "recovery and payload",
-                  "software",
-                  "structures"
+                  "Business",
+                  "Electrical",
+                  "Software",
+                  "Propulsion",
+                  "Recovery and Payload",
+                  "Structures"
                 ]
               },
               "position": {
                 "type": "string",
-                "enum": ["team lead", "subteam lead", "member"],
+                "enum": [
+                  "team lead",
+                  "subteam lead",
+                  "member"
+                ],
                 "default": "member"
               },
               "college": {
                 "type": "string",
-                "enum": ["COE", "CAS", "CALS", "Dyson", "Hotel", "ILR"],
-                "default": "COE"
+                "enum": [
+                  "Duffield College of Engineering",
+                  "College of Arts and Sciences",
+                  "College of Agriculture and Life Sciences",
+                  "Dyson School of Applied Economics and Management",
+                  "Nolan School of Hotel Administration",
+                  "College of Human Ecology",
+                  "School of Industrial and Labor Relations",
+                  "College of Architecture, Art, and Planning",
+                  "Brooks School of Public Policy"
+                ],
+                "default": "Duffield College of Engineering"
               },
               "gradYear": {
                 "type": "integer"
@@ -49,6 +63,13 @@
                 "type": "string"
               },
               "minor": {
+                "type": "string"
+              },
+              "linkedin": {
+                "type": "string",
+                "format": "uri"
+              },
+              "bio": {
                 "type": "string"
               }
             }
