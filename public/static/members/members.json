@@ -269,6 +269,14 @@
         "college": "Duffield College of Engineering",
         "gradYear": 2029
       },
+	  {
+        "name": "Andrew Craig",
+        "subteam": "Propulsion",
+        "position": "member",
+        "major": "Chemical Engineering",
+        "college": "Duffield College of Engineering",
+        "gradYear": 2030
+      },
       {
         "name": "Ayanna Fulga",
         "subteam": "Propulsion",
@@ -320,6 +328,14 @@
         "college": "Duffield College of Engineering",
         "gradYear": 2029
       },
+	  {
+		"name": "Kayla Miller",
+		"subteam": "Propulsion",
+		"position": "member",
+		"major": "Physics",
+		"college": "College of Arts and Sciences",
+		"gradYear": 2030
+	  },
       {
         "name": "Nicholas Schneider",
         "subteam": "Propulsion",
@@ -530,6 +546,15 @@
         "college": "Duffield College of Engineering",
         "gradYear": 2030
       }
+	  {
+        "name": "Tami Omole",
+        "subteam": "Structures",
+        "position": "member",
+        "major": "Public Policy",
+		"minor": "Aerospace Engineering",
+        "college": "Brooks School of Public Policy",
+        "gradYear": 2029
+      },
     ]
   }
 }
